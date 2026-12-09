@@ -1,0 +1,15 @@
+{
+  "name": "warrior-bootcamp-root",
+  "version": "1.0.0",
+  "description": "Root runner for warrior bootcamp microservices",
+  "scripts": {
+    "install-all": "npm install --prefix backend-user && npm install --prefix backend-scm && npm install --prefix frontend",
+    "start-user": "cd backend-user && node server.js",
+    "start-scm": "cd backend-scm && node server.js",
+    "start-frontend": "cd frontend && npm start",
+    "start": "concurrently \"npm run start-user\" \"npm run start-scm\" \"npm run start-frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
